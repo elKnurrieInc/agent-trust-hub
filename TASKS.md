@@ -7,8 +7,12 @@
 
 ## Phase 1: Discovery
 
-- [ ] RESEARCH.md — scout researches competitors, security tools, OpenClaw skills architecture
-- [ ] CONTENT-DRAFT.md — ink drafts documentation structure, CLI help text
+- [x] RESEARCH.md — scout researches competitors, security tools, OpenClaw skills architecture ✅
+- [x] CONTENT-DRAFT.md — ink drafts documentation structure, CLI help text ✅
+
+## Phase 2: Design
+
+- [ ] DESIGN-SPEC.md — pixel designs CLI UX, report format, scoring algorithm 🔄
 
 ## Phase 2: Design
 
