@@ -12,15 +12,11 @@
 
 ## Phase 2: Design
 
-- [ ] DESIGN-SPEC.md — pixel designs CLI UX, report format, scoring algorithm 🔄
-
-## Phase 2: Design
-
-- [ ] DESIGN-SPEC.md — pixel designs CLI UX, report format, scoring algorithm
+- [x] DESIGN-SPEC.md — pixel designs CLI UX, report format, scoring algorithm ✅
 
 ## Phase 3: Build
 
-- [ ] Project scaffold (dev-1)
+- [ ] Project scaffold (dev-1) 🔄 IN PROGRESS
 - [ ] Core scanner implementation
 - [ ] Trust score algorithm
 - [ ] Report generation (JSON + markdown)
